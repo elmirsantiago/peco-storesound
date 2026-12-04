@@ -101,3 +101,34 @@
   color: white;
   font-size: 11px;
 }
+
+/* Selector de categorías del administrador */
+
+.admin-form-grid select {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 38px 10px 12px;
+
+  background-color: #101827;
+  color: #ffffff;
+
+  border: 1px solid #334155;
+  border-radius: 8px;
+
+  font: inherit;
+  font-size: 14px;
+
+  cursor: pointer;
+  color-scheme: dark;
+}
+
+.admin-form-grid select:focus {
+  outline: none;
+  border-color: #00c8f8;
+  box-shadow: 0 0 0 2px rgba(0, 200, 248, 0.15);
+}
+
+.admin-form-grid select option {
+  background-color: #101827;
+  color: #ffffff;
+}
